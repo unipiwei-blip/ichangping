@@ -390,4 +390,16 @@
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.ichangping.cn/article/business-premise-multi-address-2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ichangping.cn/article/consumer-complaint-handling-2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
